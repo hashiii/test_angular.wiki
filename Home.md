@@ -11,3 +11,7 @@ npm is the package manager for JavaScript. Find, share, and reuse packages of co
 
 http://juristr.com/blog/2016/06/ng2-getting-started-for-beginners/
 gettureualの方の
+
+
+atomがうまくいかないうーん。
+https://github.com/TypeStrong/atom-typescript/issues/1098
